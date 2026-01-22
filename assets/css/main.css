@@ -2278,3 +2278,15 @@ button,
   color: #802628;
   font-weight: 600;
 }
+
+.form-success {
+  color: #802628;          /* Zonta dark red */
+  font-weight: 700;        /* bold */
+  font-size: 1.1em;        /* slightly bigger */
+  margin-top: 1em;
+}
+
+.form-error {
+  color: #802628;
+  font-weight: 600;
+}
