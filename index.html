@@ -11,6 +11,41 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<style>
+			/* Scroll box container */
+			.elfsight-app-01b0d0c3-f880-491a-927d-38402c39ac91 {
+			  width: 100%;
+			  max-width: 550px;
+			  height: 320px;          /* choose your box height */
+			  overflow: auto;         /* IMPORTANT: scroll inside */
+			  border: 1px solid rgba(0,0,0,0.15);
+			  border-radius: 8px;
+			  padding: 8px;
+			  margin-top: 1.5em;
+			  box-sizing: border-box;
+			}
+		  
+			/* Ensure the embedded Elfsight iframe doesn't expand the page */
+			.elfsight-app-01b0d0c3-f880-491a-927d-38402c39ac91 iframe {
+			  width: 100% !important;
+			  height: 100% !important;
+			  display: block;
+			}
+
+			/* FIX: make left + right same height in the banner */
+			#banner { 
+			align-items: stretch;
+			}
+
+			/* FIX: make the image fill the right side */
+			#banner .image img {
+			width: 100% !important;
+			height: 100% !important;
+			object-fit: cover;
+			display: block;
+			}
+		</style>
+			
 	</head>
 	<body class="is-preload">
 
@@ -55,14 +90,24 @@
 										</header>
 										<p>The Zonta Club of Sydney Breakfast is proud of our local initiatives, including fundraising and advocacy to support women and girls in our community. We also collaborate with partner organisations and local services, providing financial support and practical resources where they are most needed.</p>
 										<ul class="actions">
-											<li><a href="#" class="button big">Learn More</a></li>
+											<li><a href="about.html" class="button big">Learn More</a></li>
 										</ul>
+
+										<!-- Elfsight LinkedIn Feed | Untitled LinkedIn Feed -->
+										<h3 class="latest-news-title">Latest News</h3>
+
+										<script src="https://elfsightcdn.com/platform.js" async></script>
+										<div class="elfsight-app-01b0d0c3-f880-491a-927d-38402c39ac91" data-elfsight-app-lazy></div>
 									</div>
+									
+
 									<span class="image object">
-										<img src="images/group.jpg" alt="" />
+										<img src="images/group.jpg" alt="zonta sydney breakfast club members" />
 									</span>
 								</section>
 
+
+								
 							<!-- Section -->
 							<section>
 								<header class="major">
@@ -113,6 +158,12 @@
 							  </section>
 							  
 
+							<section>
+
+								<header class="major"></header>
+								
+										
+							</section>
 							<!-- Section
 								<section>
 									<header class="major">
