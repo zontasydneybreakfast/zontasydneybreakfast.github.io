@@ -2290,3 +2290,17 @@ button,
   color: #802628;
   font-weight: 600;
 }
+
+.contact-graphic {
+  max-width: 1100px;     /* desktop limit */
+  width: 90%;          /* scale on smaller screens */
+  margin: 0 auto;
+  text-align: center;
+
+}
+
+.contact-graphic img {
+  width: 100%;
+  height: auto;
+}
+
